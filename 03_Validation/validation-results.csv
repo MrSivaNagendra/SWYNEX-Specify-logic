@@ -1,4 +1,4 @@
 test_id,test_case,"stimulus (reset,enable,input_a,input_b)",expected,observed,pass_fail,evidence / notes
-T01,Normal enabled operation,"0,1,1,1",1,NOT RUN,NOT RUN,Run RTL testbench; capture console/log evidence.
-T02,Missing / unknown input,"0,1,X,1",X (unknown; do not coerce to 0),NOT RUN,NOT RUN,"X is a simulation representation of missing/unknown input, not a physical voltage."
-T03,Reset asserted (constraint case),"1,1,1,1",0,NOT RUN,NOT RUN,Synchronous reset is checked at rising clock edge.
+T01,Normal enabled operation,"0,1,1,1",1,1,PASS,Run RTL testbench; capture console/log evidence.
+T02,Missing / unknown input,"0,1,X,1",X (unknown; do not coerce to 0),X,PASS,"X is a simulation representation of missing/unknown input, not a physical voltage."
+T03,Reset asserted (constraint case),"1,1,1,1",0,0,PASS,Synchronous reset is checked at rising clock edge.
